@@ -1,0 +1,35 @@
+{
+  "name": "@colossusforge/ai-image-proxy",
+  "version": "1.0.0",
+  "description": "Production-ready Node.js proxy for AI image generation APIs with rate limiting, provider fallback, and token auth",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "ai",
+    "image-generation",
+    "proxy",
+    "replicate",
+    "gemini",
+    "flux",
+    "rate-limiting",
+    "api"
+  ],
+  "author": "Colossus Forge Studios",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anna-claudette/ai-image-gen-proxy.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
